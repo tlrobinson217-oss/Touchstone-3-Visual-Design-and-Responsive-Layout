@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>North Star Bakery | Contact</title>
+</head>
+<body>
+  <header>
+    <p>North Star Bakery</p>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Our Menu</a></li>
+        <li><a href="about.html">Our Story</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>We would love to hear from you</h1>
+    <p>Ask us about today’s bake, place an order, or just send a note.</p>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Send North Star Bakery a message</legend>
+        <p>
+          <label for="name">Your name</label><br>
+          <input type="text" id="name" name="name" autocomplete="name" required minlength="2" maxlength="80">
+        </p>
+        <p>
+          <label for="email">Email address</label><br>
+          <input type="email" id="email" name="email" autocomplete="email" required maxlength="254">
+        </p>
+        <p>
+          <label for="subject">What is your message about?</label><br>
+          <select id="subject" name="subject" required>
+            <option value="" selected disabled>Select a topic</option>
+            <option value="menu">Menu question</option>
+            <option value="order">Order inquiry</option>
+            <option value="other">Something else</option>
+          </select>
+        </p>
+        <p>
+          <label for="message">Your message</label><br>
+          <textarea id="message" name="message" rows="6" required minlength="10" maxlength="2000"></textarea>
+        </p>
+        <p>
+          <button type="submit">Send message</button>
+        </p>
+      </fieldset>
+    </form>
+  </main>
+  <footer>
+    <p>&copy; 2026 North Star Bakery</p>
+  </footer>
+</body>
+</html>
